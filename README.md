@@ -59,6 +59,7 @@ Each layer is maintained in its dedicated document to prevent conceptual mixing 
 - [H-ACS Case Study: Deep Cognitive Collaboration & AI Audit](case-studies/2026-10-03_anthropic-interview.md) — author-edited transcript of the October 2026 Anthropic interview.
 - [Human–AI Interaction and Sovereign Agency](docs/2026-09-06_human_ai_sovereign_agency_artifact.md) — original 6 September 2026 working artifact on human authorship and structured interaction with AI.
 - [Human–AI Reflexive Loop: Development Note and Chronology](docs/2026-11-26_human_ai_reflexive_loop_development_note.md) — development history, hypothesis, operational case template, and evidence requirements.
+- [Artifact 017 — Asceticism Clears the Vessel; Rhythm Fills It](CORE_CONCEPTS/ARTIFACT_017_ASCETICISM_CLEARS_RHYTHM_FILLS.md) — personal methodological achievement recognized on 26 September 2026: the distinction between removing drains through restraint and sustaining steadiness through rhythm.
 - External publication: Facebook, 2026-10-03 12:35 (Europe/Amsterdam).
 - Official study: https://www.anthropic.com/research/your-thoughts-on-ai
 
