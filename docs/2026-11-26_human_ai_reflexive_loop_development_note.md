@@ -19,7 +19,7 @@ This is a conditional hypothesis, not a claim that AI automatically changes exte
 
 ## 2. Development chronology
 
-The idea did not appear in isolation. Several earlier H-ACS concepts created the methodological ground for it. The chronology below distinguishes conceptual precursors from the first explicit formulation of the Human–AI Reflexive Loop.
+The idea did not appear in isolation. Several earlier H-ACS concepts created the methodological ground for it. The chronology below distinguishes conceptual precursors from the first explicit formulation of the Human–AI Reflexive Loop. It also distinguishes the existence of a written protocol from its demonstrated implementation.
 
 ### July 2026 — H-ACS as a second cognitive operating layer
 
@@ -31,20 +31,24 @@ Reference: [Artifact 005 — H-ACS as a Second Cognitive Operating Layer](../COR
 
 ### 17 August 2026 — META and EXEC distinction
 
-The Year-1 methodology protocol explicitly separated:
+The Year-1 methodology protocol explicitly described two layers:
 
 - **META:** what was observed, interpreted, hypothesized, or formulated during the research process;
 - **EXEC:** what changed outside the conversation as a consequence of a conclusion.
 
-This distinction supplied an essential methodological boundary: an insight inside a conversation is not itself an external result. An external consequence must be recorded when it actually occurs.
+This is a **documented conceptual distinction**. The existence of this description does not, by itself, demonstrate that every subsequent H-ACS insight was consistently tracked through an EXEC record or linked to an independently observable external result.
 
 Reference: [H-ACS Year 1 Methodology Phase Protocol](../CORE_CONCEPTS/HACS_YEAR_1_METHODOLOGY_PHASE_PROTOCOL_2026-08-17.md).
 
-### 18 August 2026 — Evidence-status discipline
+### 18 August 2026 — Evidence-status protocol documented; implementation not demonstrated
 
-The H-ACS Evidence Status Protocol established separate statuses for Observation, Hypothesis, Working Rule, Operationally Tested, Validated, and Externalized. It also required claims to remain provisional until their evidence meets a stated criterion.
+On 18 August 2026, the H-ACS Evidence Status Protocol v1.0 was documented. It defines six evidence categories: Observation, Hypothesis, Working Rule, Operationally Tested, Validated, and Externalized. It also specifies criteria that should govern the use of these labels.
 
-This became the evidential safeguard for the Human–AI Reflexive Loop: a coherent explanation or a personally persuasive example must not be promoted to validation without an explicit test.
+**What is established:** a written protocol containing these categories and rules existed on that date.
+
+**What is not established by that document alone:** that the categories were systematically applied to a body of real cases; that individual claims were routinely assigned and reviewed against these statuses; that evidence records were updated as cases developed; or that the protocol changed actual research practice.
+
+No completed implementation case is identified in the protocol text itself. Therefore, this date should be described as **formal documentation of an intended evidence discipline**, not as proof that evidence-status discipline was operationally implemented.
 
 Reference: [H-ACS Evidence Status Protocol v1.0](../PROTOCOLS/HACS_EVIDENCE_STATUS_PROTOCOL_V1_0.md).
 
