@@ -118,6 +118,8 @@ The retrospective date accounting is:
 
 The previous 330-day interval is not erased by the later interruption. The uninterrupted sequence was interrupted, but the prior period remains a valid part of the longitudinal record.
 
+The one-year review window from 14 December 2025 to 14 December 2026 is now closed (365 elapsed days). Counting both endpoints gives 366 calendar dates: 330 days of continuous adherence, 18 days in the intermittent deviation interval, one boundary-reset day, and 17 days of renewed adherence. The reset/recommitment process that began on 27 November was on its 18th calendar day as of 14 December, counting 27 November as Day 1.
+
 The 27 November reset day is kept separate from the renewed adherence count, which begins on 28 November. As of 14 December 2026, 17 calendar days of renewed adherence had been recorded.
 
 The report therefore does not describe the year as uninterrupted or perfect. It records the actual sequence: sustained adherence, a bounded interruption, boundary restoration, and renewed adherence.
