@@ -2,7 +2,7 @@
 
 **Reporting period:** 2026-11-01 — 2026-11-30  
 **Report date:** 2026-12-14  
-**Classification:** Behavioral Disruption / Containment / Recovery — Mixed  
+**Classification:** Behavioral Disruption / Limited Cascade / Recovery — Mixed  
 **Source:** November 2026 Cycle Table (private operational log)  
 **Version:** 1.0
 
@@ -14,13 +14,13 @@ November was the most significant month of behavioral disruption and subsequent 
 
 The Cycle Table shows a substantial reduction in recorded entries compared with October. The operator's account and the dated source notes place this decline in the context of a difficult period beginning on 9 November. The change should not be read as a direct productivity measure: the October and November workbooks function primarily as retrospective cycle-closure records, not as consistently prospective task plans.
 
-The central event was a bounded deviation affecting one behavioral commitment. The operator reports that this did not cascade into a generalized breach of the other independently maintained commitments. On 27 November, the risk-bearing contact channel was terminated, external accountability was initiated, and a corrective commitment was accepted. The renewed adherence count began on 28 November.
+The central event was an intermittent smoking-related deviation beginning on 9 November and ending with the last reported use on 27 November. The operator also reports one glass of red wine on 27 November, constituting one additional alcohol-boundary incident. The same day, the risk-bearing contact channel was terminated, the account used for that contact was deleted, external accountability was initiated, and a corrective commitment was accepted. The renewed adherence count began on 28 November. Fructose-containing sweets and possible diet cola remained under separate consideration with the spiritual adviser; their status is not classified here as either a confirmed breach or conclusively unaffected.
 
 The month therefore records three principal achievements:
 
-1. **Containment:** one deviation did not become a cascade across independent behavioral boundaries.
-2. **Boundary restoration:** the risk-bearing channel was removed, the deviation was acknowledged, and external accountability and a corrective commitment followed.
-3. **Re-entry:** the operator resumed the chosen standard rather than treating one breach as permission to abandon it.
+1. **Limited cascade containment:** repeated smoking-related violations were accompanied by one reported alcohol incident, but did not become a generalized return across all previously restricted behaviors.
+2. **Boundary restoration:** the final reported use (smoke and one glass of red wine) and the termination of the risk-bearing contact channel occurred on 27 November; external accountability and a corrective commitment followed.
+3. **Re-entry:** the operator resumed the chosen standard from 28 November rather than treating the deviation as permission to abandon it.
 
 These are operator-reported observations from a single case. They are not presented as independently verified outcomes or a universally validated recovery protocol.
 
@@ -66,17 +66,17 @@ It did not predict the onset of the deviation: the source record already identif
 
 ## 4. Three Principal Achievements
 
-### 4.1 Containment: no cascade across independent commitments
+### 4.1 Limited cascade containment
 
-The operator reports that the November deviation affected one defined behavioral boundary and did not trigger a generalized return to the other previously discontinued behaviors or a collapse of the remaining independent commitments.
+The operator reports repeated smoking-related violations between 9 and 27 November and one reported glass of red wine on 27 November, constituting a separate breach of the alcohol commitment. The episode therefore crossed more than one behavioral boundary, but the reported spread remained limited rather than becoming a generalized return to all previously restricted behaviors.
 
-This is recorded as a **non-cascade outcome**.
+The status of fructose-containing sweets and possible diet cola remained under separate consideration with the spiritual adviser at the time of this report. Neither is classified here as a confirmed breach or as conclusively unaffected.
 
-The distinction matters: a local breach and a total abandonment of a wider commitment are not the same event. The source supports the operator's retrospective account of this distinction; it has not been independently audited.
+This is recorded as a **limited cascade outcome**. It is an operator-reported retrospective account and has not been independently audited.
 
 ### 4.2 Boundary termination, acknowledgement, and external accountability
 
-On 27 November, the operator took concrete steps rather than relying on an internal intention alone:
+On 27 November, the operator reports both the final smoking-related use and one glass of red wine. On the same date, concrete corrective steps were taken rather than relying on an internal intention alone:
 
 - the contact channel associated with the risk was terminated;
 - the account used for that contact was deleted;
@@ -101,7 +101,7 @@ In engineering language:
 
 **A local deviation should trigger containment and restoration, not the abandonment of the wider standard.**
 
-This is the central lesson preserved in [Artifact 018 — Recovery Without Cascade](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITHOUT_CASCADE.md).
+This is the central lesson preserved in [Artifact 018 — Recovery With Limited Cascade](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITH_LIMITED_CASCADE.md).
 
 ## 5. Longitudinal Adherence Record and Date Accounting
 
@@ -111,16 +111,16 @@ The retrospective date accounting is:
 
 | Interval | Calendar count | Interpretation |
 |---|---:|---|
-| 2025-12-14 — 2026-11-08, inclusive | 330 days | Continuous adherence period reported by the operator |
-| 2026-11-09 — 2026-11-26, inclusive | 18 days | Intermittent deviation interval reported by the operator; not described as continuous daily occurrence |
-| 2026-11-27 | 1 day | Boundary reset, acknowledgement, and external accountability |
+| 2025-12-14 — 2026-11-08, inclusive | 330 days | Continuous adherence period reported by the operator; final day was 8 November |
+| 2026-11-09 — 2026-11-27, inclusive | 19 calendar dates | Intermittent deviation episode described by the operator as 18 days; one reported glass of red wine and the final reported smoking-related use occurred on 27 November |
+| 2026-11-27 | Same date, not an additional calendar day | Boundary termination, acknowledgement, and external accountability occurred on the date of the final reported use |
 | 2026-11-28 — 2026-12-14, inclusive | 17 days | Renewed adherence count as of the report date |
 
 The previous 330-day interval is not erased by the later interruption. The uninterrupted sequence was interrupted, but the prior period remains a valid part of the longitudinal record.
 
-The one-year review window from 14 December 2025 to 14 December 2026 is now closed (365 elapsed days). Counting both endpoints gives 366 calendar dates: 330 days of continuous adherence, 18 days in the intermittent deviation interval, one boundary-reset day, and 17 days of renewed adherence. The reset/recommitment process that began on 27 November was on its 18th calendar day as of 14 December, counting 27 November as Day 1.
+The one-year review window from 14 December 2025 to 14 December 2026 is now closed (365 elapsed days). Counting both endpoints gives 366 calendar dates: 330 days of continuous adherence through 8 November, 19 calendar dates touched by the intermittent deviation interval (9–27 November), and 17 days of renewed adherence (28 November–14 December). The operator describes the deviation as an 18-day intermittent episode; the 19-date count reflects inclusive calendar endpoints. The final reported use and the boundary-reset actions both occurred on 27 November, so that date is counted within the 9–27 November interval and is not added as a separate day. The reset/recommitment process that began on 27 November was on its 18th calendar day as of 14 December, counting 27 November as Day 1.
 
-The 27 November reset day is kept separate from the renewed adherence count, which begins on 28 November. As of 14 December 2026, 17 calendar days of renewed adherence had been recorded.
+The renewed adherence count begins on 28 November. As of 14 December 2026, 17 calendar days of renewed adherence had been recorded.
 
 The report therefore does not describe the year as uninterrupted or perfect. It records the actual sequence: sustained adherence, a bounded interruption, boundary restoration, and renewed adherence.
 
@@ -129,11 +129,11 @@ The report therefore does not describe the year as uninterrupted or perfect. It 
 | Date | Artifact / record | Status | Evidence and limits |
 |---|---|---|---|
 | 2026-11-26 | **Human–AI Reflexive Loop — Development Note** | Published; content status: Working Hypothesis | [Published document](../docs/2026-11-26_human_ai_reflexive_loop_development_note.md). The note distinguishes human authorship, AI-supported reflection, external action, and evidence requirements. It does not claim a validated causal mechanism. |
-| 2026-11-27 | **Boundary Reset and Recommitment** | Retrospective operator observation; formalized as Artifact 018 | The public version records trigger removal, acknowledgement, external accountability, and re-entry. Personal and religious details remain private. |
+| 2026-11-27 | **Boundary Reset and Recommitment After Limited Cascade** | Retrospective operator observation; formalized as Artifact 018 | The public version records trigger removal, acknowledgement, external accountability, and re-entry. Personal and religious details remain private. |
 | 2026-11-30 | **From Absence of Horizon to Personal Agency** | Working personal artifact in the Cycle Table | The note distinguishes a lack of visible professional horizon from the capacity to initiate action. Its explanatory claims remain hypotheses, not established causal findings. |
 | 2026-11-30 | **Recruitment / Interviewing Service Proposal** | External action recorded; outcome pending | A proposal was sent to a recruitment agency offering candidate-interviewing and assessment capability. The action is documented; no confirmed commercial result is claimed. |
 | 2026-11-28 | **Dream-Based Early Warning Signal** | Private observation | The source labels this material private / non-public. It is not reproduced or promoted to a predictive claim in this report. |
-| 2026-11-27 | **Recovery Without Cascade** | Observation / Working Hypothesis; published as Artifact 018 | [Artifact 018](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITHOUT_CASCADE.md) preserves the three achievements and their evidence limits. |
+| 2026-11-27 | **Recovery With Limited Cascade** | Observation / Working Hypothesis; published as Artifact 018 | [Artifact 018](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITHOUT_CASCADE.md) preserves the three achievements and their evidence limits. |
 
 ## 7. Hypotheses and Evidence Boundaries
 
@@ -192,13 +192,13 @@ A deviation does not automatically erase earlier adherence or prove that the ent
 
 The primary achievements were not a high number of closed rows or a claim of uninterrupted performance. They were:
 
-1. the deviation remained bounded and did not cascade across other independent commitments, according to the operator's account;
-2. the risk-bearing contact channel was terminated and external accountability and corrective recommitment followed;
-3. the operator resumed the chosen standard instead of using one breach as permission for continued deviation.
+1. the deviation crossed from the smoking-related boundary into one reported alcohol incident, but did not become a generalized return across the full range of previously restricted behaviors; the status of fructose-containing sweets and possible diet cola remained under separate consideration;
+2. the final reported use (smoke and one glass of red wine) occurred on 27 November, the same date the risk-bearing contact channel was terminated and external accountability and corrective recommitment followed;
+3. the operator resumed the chosen standard from 28 November instead of using the deviation as permission for continued deviation.
 
 The key sequence is:
 
-`Sustained Adherence → Local Deviation → Recognition → Boundary Termination → External Accountability → Recommitment → Renewed Adherence`
+`330 Days of Adherence → Intermittent Smoking-Related Deviation → One Alcohol Incident → Boundary Termination on 27 November → External Accountability → Recommitment → Renewed Adherence from 28 November`
 
 This record preserves both the interruption and the recovery. It does not convert a single personal case into a validated universal method.
 
@@ -207,6 +207,6 @@ This record preserves both the interruption and the recovery. It does not conver
 [1] Private source workbook: November 2026 Cycle Table, daily sheets 01.11.2026–30.11.2026; reviewed 14.12.2026.  
 [2] Private source workbook: October 2026 Cycle Table, daily sheets 01.10.2026–31.10.2026; reviewed 14.12.2026.  
 [3] [Human–AI Reflexive Loop — Development Note, 26.11.2026](../docs/2026-11-26_human_ai_reflexive_loop_development_note.md).  
-[4] [Artifact 018 — Recovery Without Cascade](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITHOUT_CASCADE.md).
+[4] [Artifact 018 — Recovery With Limited Cascade](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITH_LIMITED_CASCADE.md).
 
-The original Cycle Table workbooks and detailed personal chronology remain private. Names, contact details, private messages, detailed religious practice, personal financial-risk entries, and family or health information are not reproduced in this public report.
+The original Cycle Table workbooks and detailed personal chronology remain private. Names, contact details, private messages, detailed religious practice, personal financial-risk entries, and family or health information are not reproduced in this public report. The unresolved classification of fructose-containing sweets and possible diet cola is explicitly left open pending separate guidance.
