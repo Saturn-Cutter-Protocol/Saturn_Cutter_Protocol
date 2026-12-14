@@ -37,11 +37,11 @@ The one-year review window from 14 December 2025 to 14 December 2026 is now clos
 
 ### 3.1 Limited cascade containment
 
-The operator reports repeated smoking-related violations between 9 and 27 November, together with one reported glass of red wine on 27 November, constituting a separate breach of the alcohol commitment. The spread was therefore not zero: the episode crossed from the smoking boundary into one alcohol incident. The operator does not report a generalized return to the full range of previously restricted behaviors.
+The operator reports repeated smoking-related violations between 9 and 27 November, together with one reported glass of red wine on 27 November, constituting a separate breach of the alcohol commitment. The spread was therefore not zero: the episode crossed from the smoking boundary into one alcohol incident. According to the operator's self-report, coffee and the principal sugar commitment were not violated.
 
-The status of fructose-containing sweets and possible diet cola remained under separate consideration with the spiritual adviser at the time this report was prepared. Neither is classified here as a confirmed breach or as conclusively unaffected. The report therefore avoids claiming that every other restriction remained completely untouched.
+The question of fructose-containing sweets and possible diet cola was referred to the spiritual adviser and remains unresolved; no conclusion is made here about whether either constituted a breach. This record therefore does not claim that every other restriction was independently confirmed as intact.
 
-This is the first achievement: **the cascade was limited, recognized, and stopped; it did not become a generalized return across all previous restrictions**.
+This is the first achievement: **the reported spread was limited to the smoking-related violations and one additional alcohol incident; according to the operator's self-report, coffee and the principal sugar commitment were not violated, while the sweets and diet-cola question remains unresolved.**
 
 Evidence boundary: this is an operator-reported retrospective account. It has not been independently audited.
 
@@ -103,7 +103,7 @@ This artifact is distinct from:
 - **Artifact 017 — Asceticism Cleared the Vessel; Rhythm Fills It**, which distinguishes restraint from sustainable daily rhythm.
 - **Artifact 006 — 250-Day Oath Continuity**, a historical checkpoint recorded at an earlier date. The later deviation does not retroactively alter what was recorded at that earlier checkpoint; this artifact adds the subsequent event to the longitudinal history.
 
-Artifact 018 addresses a different question: **how a deviation that crossed from one behavioral boundary into one additional reported incident was stopped before it became a generalized return, and how the operator re-entered the chosen standard.**
+Artifact 018 addresses a different question: **how, according to the operator's retrospective account, a deviation crossed from one behavioral boundary into one additional reported incident and was stopped; which other commitments were reportedly not violated; which items remained unresolved; and how the operator re-entered the chosen standard.**
 
 ## 6. Evidence limits
 
@@ -114,7 +114,8 @@ Artifact 018 addresses a different question: **how a deviation that crossed from
 - One reported glass of red wine on 27 November, constituting one alcohol-boundary incident.
 - Boundary termination and external accountability on 27 November, the same date as the final reported use.
 - A renewed adherence count beginning 28 November.
-- Fructose-containing sweets and possible diet cola remained under separate consideration; their status is not classified in this public record.
+- According to the operator's self-report, coffee and the principal sugar commitment were not violated.
+- The question of fructose-containing sweets and possible diet cola was referred to the spiritual adviser and remains unresolved; this public record makes no determination whether either constituted a breach.
 
 ### Working hypotheses
 
