@@ -31,6 +31,8 @@ The operator reports the following sequence:
 
 The 330-day interval is a historical record and is not erased by the later interruption. The uninterrupted sequence was interrupted; the prior period remains part of the longitudinal record.
 
+The one-year review window from 14 December 2025 to 14 December 2026 is now closed (365 elapsed days). Counting both endpoints gives 366 calendar dates: 330 days of continuous adherence, 18 days in the intermittent deviation interval, one boundary-reset day, and 17 days of renewed adherence. The reset/recommitment process that began on 27 November was on its 18th calendar day as of 14 December, counting 27 November as Day 1.
+
 ## 3. Three achievements recorded in the case
 
 ### 3.1 Containment: no cascade across independent boundaries
