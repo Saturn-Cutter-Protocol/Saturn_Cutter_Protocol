@@ -14,11 +14,11 @@ November was the most significant month of behavioral disruption and subsequent 
 
 The Cycle Table shows a substantial reduction in recorded entries compared with October. The operator's account and the dated source notes place this decline in the context of a difficult period beginning on 9 November. The change should not be read as a direct productivity measure: the October and November workbooks function primarily as retrospective cycle-closure records, not as consistently prospective task plans.
 
-The central event was an intermittent smoking-related deviation beginning on 9 November and ending with the last reported use on 27 November. The operator also reports one glass of red wine on 27 November, constituting one additional alcohol-boundary incident. The same day, the risk-bearing contact channel was terminated, the account used for that contact was deleted, external accountability was initiated, and a corrective commitment was accepted. The renewed adherence count began on 28 November. Fructose-containing sweets and possible diet cola remained under separate consideration with the spiritual adviser; their status is not classified here as either a confirmed breach or conclusively unaffected.
+The central event was an intermittent smoking-related deviation beginning on 9 November and ending with the last reported use on 27 November. The operator also reports one glass of red wine on 27 November, constituting one additional alcohol-boundary incident. The same day, the risk-bearing contact channel was terminated, the account used for that contact was deleted, external accountability was initiated, and a corrective commitment was accepted. The renewed adherence count began on 28 November. According to the operator's self-report, coffee and the principal sugar commitment were not violated. The question of fructose-containing sweets and possible diet cola was referred to the spiritual adviser and remains unresolved; this report makes no determination as to whether either constituted a breach.
 
 The month therefore records three principal achievements:
 
-1. **Limited cascade containment:** repeated smoking-related violations were accompanied by one reported alcohol incident, but did not become a generalized return across all previously restricted behaviors.
+1. **Limited cascade containment:** the reported sequence involved repeated smoking-related violations and one reported alcohol incident. According to the operator's self-report, coffee and the principal sugar commitment were not violated. The question of fructose-containing sweets and possible diet cola was referred to the spiritual adviser and remains unresolved. This supports describing the episode as a limited cascade, not as a verified absence of other breaches.
 2. **Boundary restoration:** the final reported use (smoke and one glass of red wine) and the termination of the risk-bearing contact channel occurred on 27 November; external accountability and a corrective commitment followed.
 3. **Re-entry:** the operator resumed the chosen standard from 28 November rather than treating the deviation as permission to abandon it.
 
@@ -68,9 +68,7 @@ It did not predict the onset of the deviation: the source record already identif
 
 ### 4.1 Limited cascade containment
 
-The operator reports repeated smoking-related violations between 9 and 27 November and one reported glass of red wine on 27 November, constituting a separate breach of the alcohol commitment. The episode therefore crossed more than one behavioral boundary, but the reported spread remained limited rather than becoming a generalized return to all previously restricted behaviors.
-
-The status of fructose-containing sweets and possible diet cola remained under separate consideration with the spiritual adviser at the time of this report. Neither is classified here as a confirmed breach or as conclusively unaffected.
+The operator reports repeated smoking-related violations between 9 and 27 November and one reported glass of red wine on 27 November, constituting a separate breach of the alcohol commitment. According to the operator's self-report, coffee and the principal sugar commitment were not violated. The question of fructose-containing sweets and possible diet cola was referred to the spiritual adviser and remains unresolved; no conclusion is made here about whether either constituted a breach. The evidence therefore supports describing the event as a limited cascade—smoking-related violations plus one reported alcohol incident—not as a generalized return across all previous restrictions.
 
 This is recorded as a **limited cascade outcome**. It is an operator-reported retrospective account and has not been independently audited.
 
@@ -133,7 +131,7 @@ The report therefore does not describe the year as uninterrupted or perfect. It 
 | 2026-11-30 | **From Absence of Horizon to Personal Agency** | Working personal artifact in the Cycle Table | The note distinguishes a lack of visible professional horizon from the capacity to initiate action. Its explanatory claims remain hypotheses, not established causal findings. |
 | 2026-11-30 | **Recruitment / Interviewing Service Proposal** | External action recorded; outcome pending | A proposal was sent to a recruitment agency offering candidate-interviewing and assessment capability. The action is documented; no confirmed commercial result is claimed. |
 | 2026-11-28 | **Dream-Based Early Warning Signal** | Private observation | The source labels this material private / non-public. It is not reproduced or promoted to a predictive claim in this report. |
-| 2026-11-27 | **Recovery With Limited Cascade** | Observation / Working Hypothesis; published as Artifact 018 | [Artifact 018](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITHOUT_CASCADE.md) preserves the three achievements and their evidence limits. |
+| 2026-11-27 | **Recovery With Limited Cascade** | Observation / Working Hypothesis; published as Artifact 018 | [Artifact 018](../CORE_CONCEPTS/ARTIFACT_018_RECOVERY_WITH_LIMITED_CASCADE.md) preserves the three achievements and their evidence limits. |
 
 ## 7. Hypotheses and Evidence Boundaries
 
@@ -192,7 +190,7 @@ A deviation does not automatically erase earlier adherence or prove that the ent
 
 The primary achievements were not a high number of closed rows or a claim of uninterrupted performance. They were:
 
-1. the deviation crossed from the smoking-related boundary into one reported alcohol incident, but did not become a generalized return across the full range of previously restricted behaviors; the status of fructose-containing sweets and possible diet cola remained under separate consideration;
+1. the reported deviation included smoking-related violations and one reported alcohol incident; according to the operator's self-report, coffee and the principal sugar commitment were not violated; fructose-containing sweets and possible diet cola were referred to the spiritual adviser and remain unresolved;
 2. the final reported use (smoke and one glass of red wine) occurred on 27 November, the same date the risk-bearing contact channel was terminated and external accountability and corrective recommitment followed;
 3. the operator resumed the chosen standard from 28 November instead of using the deviation as permission for continued deviation.
 
